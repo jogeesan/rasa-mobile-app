@@ -56,3 +56,5 @@ Add the required Login, Home, Details, Favourites and offline-state screenshots 
 ## Assignment notes
 
 AI use and one correction are recorded in [AI_USAGE.md](./AI_USAGE.md). The assignment deadline in the supplied PDF is 13 December 2026 at 11:59 PM. Add feature-based commits as each part is completed and publish the repository link required by the assignment.
+
+![alt text](<Screenshot 2026-12-13 215351.png>) ![alt text](<Screenshot 2026-12-13 215245.png>) ![alt text](<Screenshot 2026-12-13 215230.png>) ![alt text](<Screenshot 2026-12-13 215207.png>) ![alt text](<Screenshot 2026-12-13 215152.png>)
