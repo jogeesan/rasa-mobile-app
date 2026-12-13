@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "rasa",
+    "name": "Rasa",
     "slug": "rasa",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,6 +20,13 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "assignment": "IN3210 Assignment 2",
+      "recipeApi": "TheMealDB"
     }
   }
 }
