@@ -13,7 +13,7 @@ npm start
 
 On Windows PowerShell, copy the environment file with `Copy-Item .env.example .env`. The example uses TheMealDB's public development key. Expo reads `EXPO_PUBLIC_MEALDB_API_KEY` at bundle time; restart Expo after changing `.env`.
 
-Run on a device with Expo Go or an emulator. Secure token storage uses Expo SecureStore. The DummyJSON auth API needs a working internet connection; local recipe data and favourites are available offline after they have been loaded once.
+Run on a device with Expo Go or an emulator. On iOS and Android, the auth token uses Expo SecureStore. Browser preview keeps the signed-in state in memory only because browser JavaScript does not provide the same Keychain/Keystore storage; reloading the page signs out. The DummyJSON auth API needs a working internet connection; local recipe data and favourites are available offline after they have been loaded once.
 
 ## App flow
 
